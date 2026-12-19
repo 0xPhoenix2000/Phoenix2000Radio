@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="p2k_bg">#FF0A000D</color>
+    <style name="Theme.Phoenix2000" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/p2k_bg</item>
+        <item name="android:statusBarColor">@color/p2k_bg</item>
+        <item name="android:navigationBarColor">@color/p2k_bg</item>
+    </style>
+</resources>
